@@ -2,4 +2,9 @@
 __pycache__/*
 examples_dreamer_tsception/*
 refs/*
+movieclips/*
+documents/*
 data/*
+.DS_Store
+results/*
+results.zip
